@@ -1,9 +1,5 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "framework": null,
-  "installCommand": "echo 'site offline - no install'",
-  "buildCommand": "echo 'site offline - serving offline/ only'",
-  "outputDirectory": "offline",
   "headers": [
     {
       "source": "/(.*)",
